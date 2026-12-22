@@ -1,9 +1,9 @@
 {
-  "geode": "4.0.0",
+  "geode": "6.0.0",
   "gd": {
-    "win": "2.2074",
-    "android": "2.2074",
-    "mac": "2.2074"
+    "win": "2.2091",
+    "android": "2.2091",
+    "mac": "2.2091"
   },
   "id": "cebulaplp.random-jumpscare",
   "name": "Random Jumpscare",
@@ -14,9 +14,6 @@
   "resources": {
     "sprites": [
       "resources/jumpscare.png"
-    ],
-    "files": [
-      "resources/jumpscare.mp3"
     ]
   },
   "settings": {
