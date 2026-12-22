@@ -1,0 +1,52 @@
+{
+  "geode": "4.0.0",
+  "gd": {
+    "win": "2.2074",
+    "android": "2.2074",
+    "mac": "2.2074"
+  },
+  "id": "cebulaplp.random-jumpscare",
+  "name": "Random Jumpscare",
+  "version": "v1.0.0",
+  "developer": "cebulaplp",
+  "description": "Losowe jumpscare'y podczas grania w Geometry Dash",
+  "tags": ["gameplay", "joke"],
+  "resources": {
+    "sprites": [
+      "resources/jumpscare.png"
+    ],
+    "files": [
+      "resources/jumpscare.mp3"
+    ]
+  },
+  "settings": {
+    "enabled": {
+      "type": "bool",
+      "name": "Włączone",
+      "default": true
+    },
+    "chance": {
+      "type": "float",
+      "name": "Szansa (%)",
+      "description": "Szansa na jumpscare co kilka sekund",
+      "default": 5.0,
+      "min": 0.1,
+      "max": 50.0
+    },
+    "interval": {
+      "type": "float",
+      "name": "Interwał (s)",
+      "description": "Co ile sekund sprawdzać czy dać jumpscare",
+      "default": 8.0,
+      "min": 2.0,
+      "max": 30.0
+    },
+    "duration": {
+      "type": "float",
+      "name": "Czas trwania (s)",
+      "default": 1.2,
+      "min": 0.3,
+      "max": 5.0
+    }
+  }
+}
